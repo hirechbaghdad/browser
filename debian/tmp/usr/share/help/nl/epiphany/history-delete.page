@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<page xmlns="http://projectmallard.org/1.0/" xmlns:its="http://www.w3.org/2005/11/its" type="topic" style="task" id="history-delete" xml:lang="nl">
+
+  <info>
+    <link type="guide" xref="index#privacy"/>
+    <revision pkgversion="3.10" date="2013-06-30" status="candidate"/>
+    <revision pkgversion="3.33" date="2019-04-08" status="candidate"/>
+
+    <credit type="author copyright">
+      <name>Ekaterina Gerasimova</name>
+      <email its:translate="no">kittykat3756@gmail.com</email>
+      <years>2013</years>
+    </credit>
+<!--    <credit type="copyright editor">
+      <name></name>
+      <email its:translate="no"></email>
+      <years></years>
+    </credit>-->
+
+    <include xmlns="http://www.w3.org/2001/XInclude" href="legal.xml"/>
+
+    <desc>Hoe verwijder ik een of meerdere webpagina’s uit mijn geschiedenis?</desc>
+  
+    <mal:credit xmlns:mal="http://projectmallard.org/1.0/" type="translator copyright">
+      <mal:name>Nathan Follens</mal:name>
+      <mal:email>nfollens@gnome.org</mal:email>
+      <mal:years>2022.</mal:years>
+    </mal:credit>
+  </info>
+
+  <title>Geschiedenis wissen</title>
+
+  <p>Mogelijk wilt u soms uw geschiedenis wissen, bijvoorbeeld om bepaalde items te verwijderen die u niet in uw zoekresultaten wilt zien. U kunt één resultaat, alle resultaten van één website of uw volledige geschiedenis verwijderen.</p>
+
+  <steps>
+    <item>
+      <p>Klik op de menuknop in de rechterbovenhoek van het venster en selecteer <gui style="menuitem">Geschiedenis</gui>.</p>
+    </item>
+    <item>
+      <p>Klik op ‘Verwijderen’ om ongewenste pagina’s voorgoed te verwijderen.</p>
+    </item>
+  </steps>
+
+  <p>U kunt uw volledige geschiedenis verwijderen door op <gui style="button">Alles wissen</gui> te klikken.</p>
+
+</page>

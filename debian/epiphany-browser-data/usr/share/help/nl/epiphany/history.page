@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<page xmlns="http://projectmallard.org/1.0/" xmlns:its="http://www.w3.org/2005/11/its" type="topic" style="task" id="history" xml:lang="nl">
+
+  <info>
+    <link type="guide" xref="index#start"/>
+    <link type="seealso" xref="history-delete"/>
+    <revision pkgversion="3.10" date="2013-06-30" status="candidate"/>
+
+    <credit type="author copyright">
+      <name>Ekaterina Gerasimova</name>
+      <email its:translate="no">kittykat3756@gmail.com</email>
+      <years>2013</years>
+    </credit>
+<!--    <credit type="copyright editor">
+      <name></name>
+      <email its:translate="no"></email>
+      <years></years>
+    </credit>-->
+
+    <include xmlns="http://www.w3.org/2001/XInclude" href="legal.xml"/>
+
+    <desc>Waarom zie ik een lijst van webpagina’s wanneer ik in de adresbalk begin te typen?</desc>
+  
+    <mal:credit xmlns:mal="http://projectmallard.org/1.0/" type="translator copyright">
+      <mal:name>Nathan Follens</mal:name>
+      <mal:email>nfollens@gnome.org</mal:email>
+      <mal:years>2022.</mal:years>
+    </mal:credit>
+  </info>
+
+  <title>Geschiedenis</title>
+
+  <p>Uw geschiedenis, de webpagina’s die u heeft bezocht, wordt automatisch opgeslagen opdat u deze pagina’s sneller kunt terugvinden.</p>
+
+  <p>Om <em>uw geschiedenis te doorzoeken</em>, begin uw zoekterm te typen in de adresbalk, en klik op het correcte resultaat wanneer het verschijnt. De zoekopdracht bevat de titel en URL van de pagina, maar niet de inhoud ervan.</p>
+
+</page>

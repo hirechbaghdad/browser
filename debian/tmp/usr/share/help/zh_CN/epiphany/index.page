@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<page xmlns="http://projectmallard.org/1.0/" xmlns:its="http://www.w3.org/2005/11/its" type="guide" style="task" id="index" xml:lang="zh_CN">
+
+  <info>
+    <title type="link" role="trail">Web 帮助</title>
+    <title type="link">Web 帮助</title>
+    <!-- The text title is used on the help.gnome.org -->
+    <title type="text">Web 帮助</title>
+    <revision pkgversion="3.10" date="2013-07-02" status="review"/>
+    <!-- Bookmarks sections need rewritten for Epiphany 3.24 -->
+    <revision pkgversion="3.24" date="2017-03-07" status="outdated"/>
+
+    <include xmlns="http://www.w3.org/2001/XInclude" href="legal.xml"/>
+
+    <desc><app>Web</app>，以前被称为 <app>Epiphany</app>，是 GNOME 网络浏览器。开始使用 <app>Web</app> 并了解可用的功能。</desc>
+
+  </info>
+
+  <title><media type="image" width="48px" height="48px" its:translate="no" src="media/org.gnome.Epiphany.svg"/> Web</title>
+
+  <section id="start" style="2column">
+    <title>使用入门</title>
+  </section>
+
+  <section id="privacy" style="2column">
+    <title>你的隐私</title>
+  </section>
+
+  <section id="adv" style="2column">
+    <title>高级浏览</title>
+  </section>
+
+  <section id="pref" style="2column">
+    <title>选项与设置</title>
+  </section>
+
+  <section id="prob" style="2column">
+    <title>常见问题</title>
+  </section>
+
+</page>

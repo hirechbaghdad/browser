@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<page xmlns="http://projectmallard.org/1.0/" xmlns:its="http://www.w3.org/2005/11/its" type="topic" style="task" id="pref-font" xml:lang="nl">
+
+  <info>
+    <link type="guide" xref="index#pref"/>
+    <revision pkgversion="3.10" date="2013-07-06" status="candidate"/>
+    <revision pkgversion="3.12" date="2014-01-28" status="final"/>
+    <revision pkgversion="3.33" date="2019-04-08" status="final"/>
+    <revision pkgversion="40.alpha" date="2021-01-12" status="final"/>
+
+    <credit type="author copyright">
+      <name>Gordon Hill</name>
+      <email its:translate="no">caseyweederman@gmail.com</email>
+      <years>2013</years>
+    </credit>
+    <credit type="copyright editor">
+      <name>Ekaterina Gerasimova</name>
+      <email its:translate="no">kittykat3756@gmail.com</email>
+      <years>2013</years>
+    </credit>
+    <credit type="copyright editor">
+      <name>Federico Bruni</name>
+      <email its:translate="no">fede@inventati.org</email>
+      <years>2021</years>
+    </credit>
+
+    <include xmlns="http://www.w3.org/2001/XInclude" href="legal.xml"/>
+
+    <desc>Gebruik een aangepast lettertype voor de weergave van webpagina’s.</desc>
+  
+    <mal:credit xmlns:mal="http://projectmallard.org/1.0/" type="translator copyright">
+      <mal:name>Nathan Follens</mal:name>
+      <mal:email>nfollens@gnome.org</mal:email>
+      <mal:years>2022.</mal:years>
+    </mal:credit>
+  </info>
+
+  <title>Het lettertype wijzigen</title>
+
+  <p>Standaard wordt uw systeemlettertype - waar mogelijk - gebruikt voor de weergave van webpagina’s. Als u gebruik maakt van de <gui href="help:gnome-help/a11y-font-size">Grote tekst</gui>-instelling voor universele toegang, zal dit in acht genomen worden. U kunt dit wijzigen en verschillende lettertypen gebruiken bij het bekijken van websites.</p>
+
+  <steps>
+    <item>
+      <p>Klik op de menuknop in de rechterbovenhoek van het venster en selecteer <guiseq><gui style="menuitem">Voorkeuren</gui> <gui style="tab">Uiterlijk</gui></guiseq>.</p>
+    </item>
+    <item>
+      <p>Schakel <gui>Aangepaste lettertypes gebruiken</gui> in.</p>
+    </item>
+    <item>
+      <p>Klik op het lettertype om de lettertypekeuze te openen, waar u een ander lettertype of een andere lettergrootte kunt selecteren.</p>
+    </item>
+    <item>
+      <p>Klik op <gui style="button">Selecteren</gui> om uw keuze op te slaan.</p>
+    </item>
+  </steps>
+
+  <p>U kunt lettergrootte ook vergroten met de sneltoets <keyseq><key>Ctrl</key><key>+</key></keyseq> en verkleinen met <keyseq><key>Ctrl</key><key>-</key></keyseq>.</p>
+
+</page>

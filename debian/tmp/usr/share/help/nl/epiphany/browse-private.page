@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<page xmlns="http://projectmallard.org/1.0/" xmlns:its="http://www.w3.org/2005/11/its" type="topic" style="task" id="browse-private" xml:lang="nl">
+
+  <info>
+    <link type="guide" xref="index#adv"/>
+    <revision pkgversion="3.10" date="2013-06-30" status="candidate"/>
+    <revision pkgversion="3.12" date="2014-01-28" status="final"/>
+    <revision pkgversion="3.33" date="2019-04-08" status="final"/>
+
+    <credit type="author copyright">
+      <name>Ekaterina Gerasimova</name>
+      <email its:translate="no">kittykat3756@gmail.com</email>
+      <years>2013</years>
+    </credit>
+<!--    <credit type="copyright editor">
+      <name></name>
+      <email its:translate="no"></email>
+      <years></years>
+    </credit>-->
+
+    <include xmlns="http://www.w3.org/2001/XInclude" href="legal.xml"/>
+
+    <desc>Wat is <em>incognito</em>modus?</desc>
+  
+    <mal:credit xmlns:mal="http://projectmallard.org/1.0/" type="translator copyright">
+      <mal:name>Nathan Follens</mal:name>
+      <mal:email>nfollens@gnome.org</mal:email>
+      <mal:years>2022.</mal:years>
+    </mal:credit>
+  </info>
+
+  <title>Privénavigatie</title>
+
+  <p>Privénavigatie is een modus dis de manier waarop uw computer en websites toegang krijgen tot uw surfinformatie beperkt. Het is handig als u uw computer wilt lenen aan een vriend, bijvoorbeeld zodat zij hun e-mails kunnen lezen via webmail, omdat u in het privénavigatievenster niet ingelogd bent op enige websites. De informatie die u in privénavigatie invoert wordt ook niet opgeslagen. Dit betekent dat privénavigatie een veiliger manier is om gevoelige websites te gebruiken, zoals internetbankieren of <link href="http://questionablecontent.net/">twijfelachtige inhoud</link>, omdat de gegevens die websites op uw computer hebben opgeslagen in de incognitomodus niet toegankelijk zijn.</p>
+
+  <note style="important">
+    <p>De incognitomodus kan websites niet tegenhouden uw surfactiviteit bij te houden. Als u anoniem wilt surfen, kies dan voor een commerciële VPN-dienst.</p>
+  </note>
+
+  <steps>
+    <title/>
+    <item>
+      <p>Klik op de menuknop in de rechterbovenhoek van het venster en selecteer <guiseq><gui style="menuitem">Nieuw incognitovenster</gui></guiseq>.</p>
+    </item>
+    <item>
+      <p>Surf in incognitomodus.</p>
+    </item>
+    <item>
+      <p>Beëindig de privénavigatiesessie door het incognitovenster te sluiten.</p>
+    </item>
+  </steps>
+
+  <p>U kunt privénavigatie onderscheiden van normale navigatie door het watermerk op het incognitovenster:</p>
+
+  <media type="image" mime="image/png" src="media/epiphany-private-3-36.png">
+    <!--This is the alt text, as read out by screen readers and if the image is
+    missing. It also describes how to re-create the image.-->
+    <p>Schermafdruk van een privénavigatievenster zonder tabbladen.</p>
+  </media>
+
+</page>

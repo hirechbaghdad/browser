@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<page xmlns="http://projectmallard.org/1.0/" xmlns:its="http://www.w3.org/2005/11/its" type="topic" style="task" id="browse-private" xml:lang="zh_CN">
+
+  <info>
+    <link type="guide" xref="index#adv"/>
+    <revision pkgversion="3.10" date="2013-06-30" status="candidate"/>
+    <revision pkgversion="3.12" date="2014-01-28" status="final"/>
+    <revision pkgversion="3.33" date="2019-04-08" status="final"/>
+
+    <credit type="author copyright">
+      <name>Ekaterina Gerasimova</name>
+      <email its:translate="no">kittykat3756@gmail.com</email>
+      <years>2013</years>
+    </credit>
+<!--    <credit type="copyright editor">
+      <name></name>
+      <email its:translate="no"></email>
+      <years></years>
+    </credit>-->
+
+    <include xmlns="http://www.w3.org/2001/XInclude" href="legal.xml"/>
+
+    <desc><em>隐身</em>模式是什么？</desc>
+  </info>
+
+  <title>隐私浏览</title>
+
+  <p>Private browsing is a mode which limits the way that your computer and
+  websites can access your browsing information. It is useful if you want to
+  lend your computer to a friend, for example, to check their email using
+  webmail because you will not be logged into any websites in the private
+  browsing window, nor will their information be saved. You might prefer
+  to use incognito mode to access sensitive websites such as Internet banking
+  and <link href="http://questionablecontent.net/">questionable content</link>
+  because data that websites have previously saved on your computer will not
+  be accessible to the websites when browsing in incognito mode.</p>
+
+  <note style="important">
+    <p>隐身模式不会阻止网站跟踪你的浏览活动。如果你需要匿名浏览网页，你应该使用商业 VPN 服务。</p>
+  </note>
+
+  <steps>
+    <title/>
+    <item>
+      <p>Press the menu button in the top-right corner of the window and select
+      <guiseq><gui style="menuitem">New Incognito Window</gui></guiseq>.</p>
+    </item>
+    <item>
+      <p>使用隐身模式浏览网络。</p>
+    </item>
+    <item>
+      <p>通过关闭隐身窗口结束隐私浏览会话。</p>
+    </item>
+  </steps>
+
+  <p>你可以通过隐身窗口的水印来区分隐私浏览和正常浏览：</p>
+
+  <media type="image" mime="image/png" src="media/epiphany-private-3-36.png">
+    <!--This is the alt text, as read out by screen readers and if the image is
+    missing. It also describes how to re-create the image.-->
+    <p>截图展示了一个没有打开标签的隐私浏览窗口。</p>
+  </media>
+
+</page>

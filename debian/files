@@ -1,0 +1,4 @@
+epiphany-browser-data_48.5-0+deb13u1_all.deb gnome optional
+epiphany-browser-dbgsym_48.5-0+deb13u1_amd64.deb debug optional automatic=yes
+epiphany-browser_48.5-0+deb13u1_amd64.buildinfo gnome optional
+epiphany-browser_48.5-0+deb13u1_amd64.deb gnome optional

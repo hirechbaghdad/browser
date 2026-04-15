@@ -1,0 +1,9 @@
+./debian/epiphany-browser.sh
+debian/tmp/usr/bin
+debian/tmp/usr/lib/x86_64-linux-gnu/epiphany-browser
+debian/tmp/usr/libexec
+debian/tmp/usr/share/applications
+debian/tmp/usr/share/dbus-1
+debian/tmp/usr/share/gnome-shell/search-providers
+debian/tmp/usr/share/man
+debian/tmp/usr/share/metainfo

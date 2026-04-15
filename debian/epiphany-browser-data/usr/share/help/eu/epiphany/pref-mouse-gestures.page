@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<page xmlns="http://projectmallard.org/1.0/" xmlns:its="http://www.w3.org/2005/11/its" type="topic" style="task" id="pref-mouse-gestures" xml:lang="eu">
+
+  <info>
+    <link type="guide" xref="index#pref"/>
+    <revision pkgversion="3.34" date="2019-06-14" status="review"/>
+    <revision pkgversion="3.38" date="2021-03-22" status="review"/>
+
+    <credit type="author copyright">
+      <name>Jan-Michael Brummer</name>
+      <email its:translate="no">jan.brummer@tabos.org</email>
+      <years>2019</years>
+    </credit>
+
+    <include xmlns="http://www.w3.org/2001/XInclude" href="legal.xml"/>
+
+    <desc>Nabigatu web-orrien artean saguaren bidez.</desc>
+  </info>
+
+  <title>Erabili sagu-keinuak</title>
+
+  <p>Sagu-keinuek aukera azkarra eskaintzen dute web-orri batetik bestera surfeatzeako eskuai teklatutik aldendu gabe. Keinu horiek abiarazteko, eutsi sakatuta saguaren erdiko botoia hurrengo sagu-keinuetako bat gauzatzeko. Saguak ez badu erdiko botoirik, ezin dira sagu-keinuak erabili.</p>
+
+  <steps>
+    <item>
+      <p>Sakatu leihoaren goiko eskuineko izkinako menu-botoia eta hautatu <guiseq><gui style="menuitem">Hobespenak</gui><gui style="tab">Orokorra</gui></guiseq>.</p>
+    </item>
+    <item>
+      <p><gui>Nabigatzea</gui> atalean, aktibatu <gui style="button">Sagu-keinuak</gui> aukera.</p>
+    </item>
+  </steps>
+
+  <p>Honako keinuak onartzen dira:</p>
+
+  <list>
+    <item>
+      <p>Saguaren erdiko botoiari eutsi, ezkerrerantz arrastatu eta ondoren erdiko botoia askatuta, atzerantz nabigatuko duzu.</p>
+    </item>
+    <item>
+      <p>Saguaren erdiko botoiari eutsi, eskuinerantz arrastatu eta ondoren erdiko botoia askatuta, aurrerantz nabigatuko duzu.</p>
+    </item>
+    <item>
+      <p>Saguaren erdiko botoiari eutsi, beherantz arrastatu eta ondoren erdiko botoia askatuta, fitxa berria sortuko duzu.</p>
+    </item>
+    <item>
+      <p>Saguaren erdiko botoiari eutsi, beherantz eta gero eskuinerantz arrastatu eta ondoren erdiko botoia askatuta, uneko fitxa itxiko duzu.</p>
+    </item>
+    <item>
+      <p>Saguaren erdiko botoiari eutsi, forantz eta gero beherantz arrastatu eta ondoren erdiko botoia askatuta, uneko fitxa birkargatuko duzu.</p>
+    </item>
+  </list>
+
+</page>

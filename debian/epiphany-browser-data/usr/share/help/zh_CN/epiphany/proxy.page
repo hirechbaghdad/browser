@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<page xmlns="http://projectmallard.org/1.0/" xmlns:its="http://www.w3.org/2005/11/its" type="topic" style="task" id="proxy" xml:lang="zh_CN">
+
+  <info>
+    <link type="guide" xref="index#privacy"/>
+    <revision pkgversion="3.15" date="2014-11-26" status="review"/>
+
+    <credit type="author copyright">
+      <name>Ekaterina Gerasimova</name>
+      <email its:translate="no">kittykat3756@gmail.com</email>
+      <years>2014</years>
+    </credit>
+
+    <include xmlns="http://www.w3.org/2001/XInclude" href="legal.xml"/>
+
+    <desc>通过使用网络代理使你的网络浏览匿名化。</desc>
+  </info>
+
+  <title>使用代理</title>
+
+  <p>你可以使用代理服务器来浏览网页。要在浏览时使用网络代理，你需要<link href="help:gnome-help/net-proxy">在 GNOME <gui>网络</gui>设置面板中设置它</link>。</p>
+
+</page>

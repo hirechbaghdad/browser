@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<page xmlns="http://projectmallard.org/1.0/" xmlns:its="http://www.w3.org/2005/11/its" type="topic" style="task" id="cert" xml:lang="nl">
+
+  <info>
+    <link type="guide" xref="index#privacy"/>
+    <revision pkgversion="3.15" date="2015-01-28" status="draft"/>
+    <revision pkgversion="3.33" date="2019-04-08" status="candidate"/>
+
+    <credit type="author copyright">
+      <name>Ekaterina Gerasimova</name>
+      <email its:translate="no">kittykat3756@gmail.com</email>
+      <years>2015</years>
+    </credit>
+
+    <include xmlns="http://www.w3.org/2001/XInclude" href="legal.xml"/>
+
+    <desc>Certificaatbeheer in <app>Web</app>.</desc>
+  
+    <mal:credit xmlns:mal="http://projectmallard.org/1.0/" type="translator copyright">
+      <mal:name>Nathan Follens</mal:name>
+      <mal:email>nfollens@gnome.org</mal:email>
+      <mal:years>2022.</mal:years>
+    </mal:credit>
+  </info>
+
+  <title>Certificaten</title>
+
+  <p><app>Web</app> heeft momenteel geen ingebouwde ondersteuning voor certificaatbeheer.</p>
+
+  <note style="advanced">
+    <p>Als u p11-kit geïnstalleerd hebt, kan u certificaten toevoegen via de opdrachtregel. Om een certificaat toe te voegen moet u het downloaden en volgende opdracht uitvoeren om het te importeren:</p>
+    <screen><output>$ </output><input>sudo trust anchor <var>/home/gebruiker/Downloads/certificate.crt</var></input></screen>
+    <p>Helaas werkt dit niet op systemen gebaseerd op Debian, zoals Ubuntu.</p>
+  </note>
+
+</page>

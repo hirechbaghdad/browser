@@ -1,0 +1,541 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copyright 2013, 2015, 2019 Epiphany contributors -->
+<component type="desktop">
+  <id>org.gnome.Epiphany</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <name>Web</name>
+  <name xml:lang="zh-Hant-TW">網頁</name>
+  <name xml:lang="zh-Hant-HK">網頁</name>
+  <name xml:lang="zh-Hans-CN">浏览器</name>
+  <name xml:lang="vi">Web</name>
+  <name xml:lang="uz-Cyrl">Веб браузер</name>
+  <name xml:lang="uk">Тенет</name>
+  <name xml:lang="ug">تور</name>
+  <name xml:lang="tr">Web</name>
+  <name xml:lang="th">เว็บ</name>
+  <name xml:lang="tg">Веб</name>
+  <name xml:lang="te">జాలం</name>
+  <name xml:lang="ta">வலை</name>
+  <name xml:lang="sv">Webb</name>
+  <name xml:lang="sr-Latn">Veb</name>
+  <name xml:lang="sr-Cyrl">Веб</name>
+  <name xml:lang="sl">Brskalnik Splet</name>
+  <name xml:lang="sk">Web</name>
+  <name xml:lang="ru">Веб-браузер</name>
+  <name xml:lang="ro">Web</name>
+  <name xml:lang="pt-BR">Web</name>
+  <name xml:lang="pt">Web</name>
+  <name xml:lang="pl">WWW</name>
+  <name xml:lang="pa">ਵੈੱਬ</name>
+  <name xml:lang="or">ୱେବ</name>
+  <name xml:lang="oc">Web</name>
+  <name xml:lang="nl">Web</name>
+  <name xml:lang="ne">वेभ</name>
+  <name xml:lang="nb">Internett</name>
+  <name xml:lang="ms">Sesawang</name>
+  <name xml:lang="mr">वेब</name>
+  <name xml:lang="ml">വെബ്</name>
+  <name xml:lang="lv">Tīmeklis</name>
+  <name xml:lang="lt">Žiniatinklis</name>
+  <name xml:lang="ko">웹</name>
+  <name xml:lang="kn">ಜಾಲ</name>
+  <name xml:lang="kk-Cyrl">Веб</name>
+  <name xml:lang="kab">Web</name>
+  <name xml:lang="ka">ვები</name>
+  <name xml:lang="ja">Web</name>
+  <name xml:lang="it">Web</name>
+  <name xml:lang="is">Vefur</name>
+  <name xml:lang="ie">Web</name>
+  <name xml:lang="id">Web</name>
+  <name xml:lang="ia">Web</name>
+  <name xml:lang="hu">Web</name>
+  <name xml:lang="hr">Web</name>
+  <name xml:lang="hi">वेब</name>
+  <name xml:lang="he">דפדפן</name>
+  <name xml:lang="gu">વેબ</name>
+  <name xml:lang="gl">Web</name>
+  <name xml:lang="ga">Gréasán</name>
+  <name xml:lang="fy">Web</name>
+  <name xml:lang="fur">Web</name>
+  <name xml:lang="fr">Web</name>
+  <name xml:lang="fi">Verkko</name>
+  <name xml:lang="fa">وب</name>
+  <name xml:lang="eu">Weba</name>
+  <name xml:lang="et">Veeb</name>
+  <name xml:lang="es">Web</name>
+  <name xml:lang="eo">Reto</name>
+  <name xml:lang="en-GB">Web</name>
+  <name xml:lang="el">Ιστός</name>
+  <name xml:lang="de">Web</name>
+  <name xml:lang="da">Web</name>
+  <name xml:lang="cs">Web</name>
+  <name xml:lang="ca-valencia">Web</name>
+  <name xml:lang="ca">Web</name>
+  <name xml:lang="bs-Latn">Web</name>
+  <name xml:lang="bg">Уеб</name>
+  <name xml:lang="be-Latn">Sieciva</name>
+  <name xml:lang="be-Cyrl">Сеціва</name>
+  <name xml:lang="as">ৱেব</name>
+  <name xml:lang="ar">الوب</name>
+  <name xml:lang="an">Web</name>
+  <name xml:lang="af">Web</name>
+  <summary>Browse the web</summary>
+  <summary xml:lang="zh-Hant-TW">瀏覽網頁</summary>
+  <summary xml:lang="zh-Hant-HK">瀏覽網頁</summary>
+  <summary xml:lang="zh-Hans-CN">浏览网络</summary>
+  <summary xml:lang="yo">Wáròyìn wẹ́ẹ̀bù náà</summary>
+  <summary xml:lang="wa">Naivyî avå les waibes</summary>
+  <summary xml:lang="vi">Duyệt qua Web</summary>
+  <summary xml:lang="uz-Cyrl">Веб браузер</summary>
+  <summary xml:lang="uz-Latn">Veb brauzer</summary>
+  <summary xml:lang="uk">Перегляд інтернету</summary>
+  <summary xml:lang="ug">توربەت كۆرۈش پروگراممىسى</summary>
+  <summary xml:lang="tr">Web’e göz at</summary>
+  <summary xml:lang="tk">Webi Ahtar</summary>
+  <summary xml:lang="th">ท่องเว็บ</summary>
+  <summary xml:lang="tg">Браузери веб</summary>
+  <summary xml:lang="te">జాలంలో విహరించండి</summary>
+  <summary xml:lang="ta">இணையத்தில் உலாவுதல்</summary>
+  <summary xml:lang="sv">Surfa på nätet</summary>
+  <summary xml:lang="sr-Latn">Razgledajte veb stranice</summary>
+  <summary xml:lang="sr-Cyrl">Разгледајте веб странице</summary>
+  <summary xml:lang="sq">Eksploro web-in</summary>
+  <summary xml:lang="sl">Brskajte po spletu</summary>
+  <summary xml:lang="sk">Prehliadajte web</summary>
+  <summary xml:lang="ru">Просмотр веб-страниц</summary>
+  <summary xml:lang="ro">Navighează în internet</summary>
+  <summary xml:lang="pt-BR">Navegue na web</summary>
+  <summary xml:lang="pt">Navegar na web</summary>
+  <summary xml:lang="ps">ګورت لټول</summary>
+  <summary xml:lang="pl">Przeglądanie stron WWW</summary>
+  <summary xml:lang="pa">ਵੈੱਬ ਦੀ ਝਲਕ</summary>
+  <summary xml:lang="or">ଓ୍ବେବକୁ ଖୋଜନ୍ତୁ</summary>
+  <summary xml:lang="oc">Navigar sul Web</summary>
+  <summary xml:lang="nn">Surf på nettet</summary>
+  <summary xml:lang="nl">Surf op het web</summary>
+  <summary xml:lang="ne">वेब ब्राउज गर्नुहोस्</summary>
+  <summary xml:lang="nds">Netkieken</summary>
+  <summary xml:lang="nb">Se på nettsider</summary>
+  <summary xml:lang="ms">Layari sesawang</summary>
+  <summary xml:lang="mr">वेब चाळणे</summary>
+  <summary xml:lang="mn-Cyrl">Вэб нээх</summary>
+  <summary xml:lang="ml">വെബ്ബില്‍ പരതുക</summary>
+  <summary xml:lang="mk">Прелистувајте го вебот</summary>
+  <summary xml:lang="mg">Hitety tranonkala</summary>
+  <summary xml:lang="mai">वेब ब्राउज़ करू</summary>
+  <summary xml:lang="lv">Pārlūkot tīmekli</summary>
+  <summary xml:lang="lt">Naršyti žiniatinklį</summary>
+  <summary xml:lang="li">Blajere op internet</summary>
+  <summary xml:lang="ku">Li torê bigere</summary>
+  <summary xml:lang="ko">웹을 탐색합니다</summary>
+  <summary xml:lang="kn">ಜಾಲವನ್ನು ವೀಕ್ಷಿಸಿ</summary>
+  <summary xml:lang="km">រកមើល​បណ្ដាញ</summary>
+  <summary xml:lang="kk-Cyrl">Интернетті шолу</summary>
+  <summary xml:lang="ka">ინტენეტში მუშაობა</summary>
+  <summary xml:lang="ja">ウェブを閲覧します</summary>
+  <summary xml:lang="it">Esplora il web</summary>
+  <summary xml:lang="is">Flakka á vefnum</summary>
+  <summary xml:lang="ig">Chọgharịa na wéèbụ̀</summary>
+  <summary xml:lang="ie">Navigar li Web</summary>
+  <summary xml:lang="id">Jelajahi web</summary>
+  <summary xml:lang="ia">Naviga le web</summary>
+  <summary xml:lang="hy">Զննել վեբը</summary>
+  <summary xml:lang="hu">A világháló böngészése</summary>
+  <summary xml:lang="hr">Pregledavanje weba</summary>
+  <summary xml:lang="hi">वेब ब्राउज़ करें</summary>
+  <summary xml:lang="he">גלישה ברשת</summary>
+  <summary xml:lang="gv">Jeeagh trooid yn eddyr-voggyl</summary>
+  <summary xml:lang="gu">વેબમાં શોધો</summary>
+  <summary xml:lang="gl">Navegar pola web</summary>
+  <summary xml:lang="ga">Brabhsáil an gréasán</summary>
+  <summary xml:lang="fy">Blêdzje troch it web</summary>
+  <summary xml:lang="fur">Navighe pal web</summary>
+  <summary xml:lang="fr">Parcourir le Web</summary>
+  <summary xml:lang="fi">Selaa verkkosivuja</summary>
+  <summary xml:lang="fa">مرور وب</summary>
+  <summary xml:lang="eu">Nabigatu webean</summary>
+  <summary xml:lang="et">Veebi sirvimine</summary>
+  <summary xml:lang="es">Navegue por la web</summary>
+  <summary xml:lang="eo">Foliumi la reton</summary>
+  <summary xml:lang="en-shaw">𐑚𐑮𐑬𐑟 𐑞 𐑢𐑧𐑚</summary>
+  <summary xml:lang="en-GB">Browse the Web</summary>
+  <summary xml:lang="en-CA">Browse the web</summary>
+  <summary xml:lang="el">Περιηγηθείτε στον Ιστό</summary>
+  <summary xml:lang="dz">ཝེབ་ བརྡ་འཚོལ་འབད།</summary>
+  <summary xml:lang="de">Im Internet surfen</summary>
+  <summary xml:lang="da">Gennemse webbet</summary>
+  <summary xml:lang="cy">Pori'r we</summary>
+  <summary xml:lang="cs">Prohlížejte si webové stránky</summary>
+  <summary xml:lang="ca-valencia">Navegueu per la web</summary>
+  <summary xml:lang="ca">Navega per la web</summary>
+  <summary xml:lang="bs-Latn">Pretražujte web stranice</summary>
+  <summary xml:lang="br">Furchal war ar genrouedad</summary>
+  <summary xml:lang="bn-IN">ওয়েব ব্রাউজ করুন</summary>
+  <summary xml:lang="bn">ওয়েব ব্রাউজ করুন</summary>
+  <summary xml:lang="bg">Сърфиране в Интернет</summary>
+  <summary xml:lang="be-Latn">Ahlad sieciva</summary>
+  <summary xml:lang="be-Cyrl">Агляд сеціва</summary>
+  <summary xml:lang="az">Vebi gəzin</summary>
+  <summary xml:lang="ast">Restola pela web</summary>
+  <summary xml:lang="as">ৱেব ব্ৰাউজ কৰক</summary>
+  <summary xml:lang="ar">تصفح الوِب</summary>
+  <summary xml:lang="an">Buscar en a web</summary>
+  <summary xml:lang="af">Blaai deur die web</summary>
+  <description>
+    <p>
+      The web browser for GNOME, featuring tight integration with the desktop
+      and a simple and intuitive user interface that allows you to focus on your
+      web pages. If you’re looking for a simple, clean, beautiful view of the
+      web, this is the browser for you.
+    </p>
+    <p xml:lang="zh-Hant-TW">《網頁》是為 GNOME 所打造的網頁瀏覽器，能與 GNOME 無縫整合；擁有簡易且直觀的使用者介面讓您能專注於網頁本身。若您在尋找簡單、乾淨、漂亮的網頁瀏覽器，《網頁》是您的絕佳選擇。</p>
+    <p xml:lang="zh-Hans-CN">GNOME 桌面的网络浏览器，与桌面紧密集成，用户界面简单直观，使您能够专注于网页浏览。如果需要的是简单，干净，美观的网页体验，这就是您的选择。</p>
+    <p xml:lang="uz-Cyrl">GNOME иш столи билан чуқур интеграциялашган ҳамда веб саҳифаларингизга диққатингизни қаратишингизга имкон берувчи фойдаланувчи интерфейсига эга бўлган веб браузер. Агарда интернет саҳифаларининг оддий, тоза, ва чиройли кўринишини излаётган бўлсангиз, ушбу браузер сиз учун.</p>
+    <p xml:lang="uk">Навігатор тенет у середовищі GNOME, який тісно інтегровано зі стільницею та має простий, інтуїтивний інтерфейс, що дозволяє зосередитись лише на вмісті сторінок. Якщо ви шукаєте простий, незасмічений і гарненький переглядач тенет, цей навігатор для вас.</p>
+    <p xml:lang="tr">GNOME için web tarayıcısı; masaüstüyle sıkı tümleşen, basit ve sezgisel kullanıcı arayüzüyle web sayfalarınıza odaklanmanızı sağlar. Eğer web ortamının yalın, temiz ve güzel görünümünü arıyorsanız aradığınız tarayıcı budur.</p>
+    <p xml:lang="th">เว็บเบราว์เซอร์สำหรับ GNOME ที่มีการเชื่อมรวมกับเดสก์ท็อป และมีอินเทอร์เฟซผู้ใช้ที่เรียบง่ายและเป็นธรรมชาติที่ช่วยให้คุณจดจ่อกับหน้าเว็บของคุณ หากคุณกำลังมองหาเบราว์เซอร์ที่แสดงเว็บในแบบที่เรียบง่าย สะอาด งามตา นี่คือเบราว์เซอร์ที่เหมาะกับคุณ</p>
+    <p xml:lang="ta">ஜீனோமுக்கான வலை உலாவி, டெஸ்க்டாப்புடன் இறுக்கமான ஒருங்கிணைப்பு மற்றும் உங்கள் வலைப்பக்கங்களில் கவனம் செலுத்த உங்களை அனுமதிக்கும் எளிய பயனர் இடைமுகம் கொண்டுள்ளது. வலையின் எளிய, பிழை இல்லா, அழகான காட்சிபடுத்துதலை நீங்கள் தேடுகிறீர்கள் என்றால், இது உங்களுக்கான உலாவி.</p>
+    <p xml:lang="sv">Webbläsaren för GNOME, med stark integration mot skrivbordet och ett enkelt, intuitivt användargränssnitt som tillåter dig att fokusera på dina webbsidor. Om du letar ett enkelt, stilrent och vackert sätt att se webben på är detta webbläsaren för dig.</p>
+    <p xml:lang="sr-Latn">Veb pregledač za Gnom je napravljen tako da se uklopi u radnu površinu. Njegov jednostavan i pametno osmišljen izgled omogućava da se bolje usredsredite na veb stranice. Ako želite jednostavan i lep pregledač veb stranica, onda je ovo pravi program za vas.</p>
+    <p xml:lang="sr-Cyrl">Веб прегледач за Гном је направљен тако да се уклопи у радну површину. Његов једноставан и паметно осмишљен изглед омогућава да се боље усредсредите на веб странице. Ако желите једноставан и леп прегледач веб страница, онда је ово прави програм за вас.</p>
+    <p xml:lang="sl">Spletni brskalnik namizja GNOME omogoča enostavno in varno brskanje spletnih strani. Enostaven in intuitiven uporabniški vmesnik omogoča hitro pregledovanje spletnih strani.</p>
+    <p xml:lang="sk">Webový prehliadač prostredia GNOME s úzkou integráciou do prostredia pracovnej plochy s jednoduchým, intuitívnym rozhraním, ktoré vám umožní sústrediť sa na webové stránky. Ak hľadáte jednoduchý, čistý a krásny pohľad na web, tento prehliadač je pre vás.</p>
+    <p xml:lang="ru">Веб-браузер для рабочего стола GNOME, обеспечивающий тесную интеграцию с рабочим столом, имеющий простой и интуитивно-понятный интерфейс, который позволяет вам сосредоточиться на веб-страницах. Если вы ищете простой, лёгкий и красивый веб-браузер, то вы его нашли.</p>
+    <p xml:lang="ro">Navigatorul web pentru GNOME beneficiază de o integrare strânsă cu spațiul de lucru și o interfață pentru utilizator simplă și intuitivă care permite concentrarea asupra paginile web vizitate. Acesta este navigatorul de ales pentru cine este în căutarea unui navigator web simplu, curat și frumos.</p>
+    <p xml:lang="pt-BR">O navegador web para o GNOME, apresentando forte integração com a área de trabalho e uma interface gráfica simples e intuitiva que permite a você concentrar-se em seus sites. Se você está à procura de uma visão simples, limpa e bonita da web, este é o navegador para você.</p>
+    <p xml:lang="pt">O navegador web para o GNOME, que apresenta uma integração perfeita com o ambiente de trabalho e um ambiente de utilizador simples e intuitivo que permite que se foque nas suas páginas de Internet.</p>
+    <p xml:lang="pl">Przeglądarka WWW dla środowiska GNOME, oferująca ścisłą integrację z pulpitem oraz prosty i intuicyjny interfejs użytkownika, umożliwiający skupienie się na stronach WWW.</p>
+    <p xml:lang="pa">ਗਨੋਮ ਲਈ ਵੈੱਬ ਬਰਾਊਜ਼ਰ ਹੈ, ਜੋ ਕਿ ਡੈਸਕਟਾਪ ਨਾਲ ਵਧੀਆ ਤਰ੍ਹਾਂ ਕਨੈਕਟ ਹੈ ਅਤੇ ਸਰਲ ਤੇ ਸੌਖੇ ਵਰਤੋਂਕਾਰ ਇੰਟਰਫ਼ੇਸ ਨਾਲ ਲੈੱਸ ਹੈ, ਜੋ ਤੁਹਾਨੂੰ ਆਪਣੇ ਵੈੱਬ ਸਫ਼ਿਆਂ ਉੱਤੇ ਫ਼ੋਕਸ ਰਹਿਣ ਦਾ ਮੌਕਾ ਦਿੰਦਾ ਹੈ। ਜੇ ਤੁਸੀਂ ਸਰਲ, ਸਾਫ਼ ਅਤੇ ਸੋਹਣੇ ਵੈੱਬ ਨੂੰ ਲੱਭ ਰਹੇ ਹੋ ਤਾਂ ਇਹ ਬਰਾਊਜ਼ਰ ਤੁਹਾਡੇ ਲਈ ਹੈ।</p>
+    <p xml:lang="oc">Lo navigador Web de GNOME, que profeita d'una integracion abotida amb lo burèu e d'una interfàcia utilizaire simpla e intuitiva que vos permet de vos concentrar sus las paginas Web. Se cercatz una vista del Web que siá simpla, neta e bèla, es lo navigador que vos cal.</p>
+    <p xml:lang="nl">De webbrowser voor GNOME biedt sterke integratie met het bureaublad en een eenvoudige, intuïtieve interface, zodat u zich kunt concentreren op uw webpagina’s. Bent u op zoek naar een eenvoudige, opgeruimde en elegante weergave van het web? Dan is dit de webbrowser voor u.</p>
+    <p xml:lang="ne">जिनोमका लागि वेब ब्राउजर, डेस्कटपसँग कसिलो एकीकरण र साधारण र सहज प्रयोगकर्ता इन्टरफेसको विशेषता जसले तपाईँलाई तपाईँको वेब पृष्ठमा फोकस गर्न अनुमति दिन्छ । यदि तपाईं वेबको सरल, स्वच्छ, सुन्दर दृश्य खोज्दै हुनुहुन्छ भने, यो तपाईंको लागि ब्राउजर हो।.</p>
+    <p xml:lang="nb">Nettleser for GNOME. Har tett integrasjon mot skrivebordet og et enkelt og intuitivt brukergrensesnitt som lar deg fokusere på nettsidene. Hvis du ser etter en enkel, ryddig og vakker visning av nettet så er dette nettleseren for deg.</p>
+    <p xml:lang="ms">Pelayar sesawang untuk GNOME, memfiturkan penyepaduan rapi dengan atas meja dengan antaramuka pengguna yang ringkas dan intuitif. Membolehkan anda kekal fokus terhadap laman sesawang anda. Jika anda mahukan laman sesawang kelihatan ringkas, kemas, dengan pandangan cantik, maka pelayar ini sesuai untuk anda.</p>
+    <p xml:lang="lv">Tīmekļa pārlūks GNOME darbvirsmai, kas ir integrēts darbvirsmā, ar vienkāršu un intuitīvu lietotāja saskarni, kas ļauj vairāk pievērst uzmanību tīmekļa lapām. Ja meklējat vienkāršu, tīru un skaistu skatu uz tīmekli, šis pārlūks ir domāts jums.</p>
+    <p xml:lang="lt">GNOME žiniatinklio naršyklė su tampria integracija su darbalaukiu ir paprasta bei intuityvia naudotojo sąsaja, kuri leidžia susitelkti ties jūsų žiniatinkliais. Jei ieškote paprastos, neapkrautos bei gražios žiniatinklio vaizdavimo programos, tai naršyklė jums.</p>
+    <p xml:lang="ko">그놈 웹브라우저. 데스크톱과 잘 연동하며, 간단하고 직관적인 인터페이스 때문에 웹 페이지에 집중할 수 있습니다. 만약 간단하고, 명료하며, 아름다운 웹탐색기를 찾고 있다면, 이것이 당신에게 꼭 맞는 브라우저입니다.</p>
+    <p xml:lang="kk-Cyrl">GNOME веб-браузері, жұмыс үстелімен тығыз біріктіру және веб-беттерге назар аударуға мүмкіндік беретін қарапайым және интуитивті пайдаланушы интерфейсі бар. Егер сіз қарапайым, таза, әдемі көрінісі бар веб-браузерін іздеп жатсаңыз, бұл сіз үшін браузер.</p>
+    <p xml:lang="ka">ბრაუზერი GNOME-სთვის, მყარად ჩაშენებული სამუშაო მაგიდასთან და მარტივი და მოსახერხებელი მომხმარებლის ინტერფეისი, რომელიც საშუალებას გაძლევთ, თქვენს ვებგვერდებზე უფრო მეტი დრო დახარჯოთ, ვიდრე ბაუზერთან. თუ ეძებთ მარტივ, სუფთა, ლამაზ ხედს ვებისთვის, ეს ბრაუზერი თქვენთვისაა.</p>
+    <p xml:lang="ja">GNOME 向けのウェブブラウザーです。デスクトップ環境との緊密な統合、およびウェブページに集中できるシンプルで直感的なインターフェースを特徴としています。シンプルで、クリーンで、Web を美しく見るためのブラウザーを探しているのなら、このブラウザーは最適です。</p>
+    <p xml:lang="it">Il browser web per GNOME, con una stretta integrazione con il desktop e una semplice e intuitiva interfaccia utente che consente di concentrarsi sulle pagine web. Se si è alla ricerca di una semplice, pulita e bella visualizzazione del web, questo è il browser per voi.</p>
+    <p xml:lang="id">Peramban web bagi GNOME, dengan fitur integrasi ketat dengan destop dan antar muka yang sederhana dan intuitif yang memungkinkan Anda berfokus pada halaman-halaman web Anda. Bila Anda mencari tampilan sederhana, bersih, dan cantik dari web, ini adalah peramban untuk Anda.</p>
+    <p xml:lang="hu">A webböngésző a GNOME-hoz, amely szorosan integrálódik az asztalba és egy egyszerű és intuitív felhasználói felület, amely lehetővé teszi a weboldalakra való összpontosítást. Ha a web egyszerű, letisztult, gyönyörű nézetét keresi, akkor ez az ön böngészője.</p>
+    <p xml:lang="hr">Internetski preglednik za GNOME radno okruženje, ima jednostavno i intuitivno sučelje koje vam omogućuje da se potpuno usredotočite na svoje web stranice. Ako tražite jednostavan, pregledan i ugodan prikaz web stranica, ovo je pravi preglednik za vas.</p>
+    <p xml:lang="hi">गनोम के लिए वेब ब्राउज़र, जिसमें डेस्कटॉप के साथ कड़ा एकीकरण और एक सरल और सहज उपयोक्ता इंटरफ़ेस है जो आपको अपने वेब पेजों पर ध्यान केंद्रित करने की अनुमति देता है। यदि आप वेब के सरल, स्वच्छ, सुंदर दृश्य की तलाश में हैं, तो यह ब्राउज़र आपके लिए है।</p>
+    <p xml:lang="he">דפדפן האינטרנט עבור  GNOME, הכולל שילוב הדוק עם שולחן העבודה וממשק משתמש פשוט המאפשר לך להתמקד בדפי האינטרנט שלך. אם חיפשת תצוגה פשוטה, נקייה ויפה של האינטרנט, דפדפן זה עבורך.</p>
+    <p xml:lang="gl">O navegador web para GNOME conta cunha grande integración co escritorio e unha interface de usuario simple e intuitiva que lle permite enfocarse nas súas páxinas web.</p>
+    <p xml:lang="fur">Il navigadôr web par GNOME, che cuntune strete integrazion cul scritori e une semplice e intuitive interface utent, al permet di concentrâsi su lis pagjinis web. Se tu stâs cirint une semplice, nete e biele visualizazion dal web, chest navigadôr al fâs par te.</p>
+    <p xml:lang="fr">Le navigateur web de GNOME profite d’une intégration poussée avec le bureau et d’une interface utilisateur simple et intuitive qui vous permet de vous concentrer sur les pages web. Si vous cherchez une vue du Web qui soit simple, propre et belle, c’est le navigateur qu’il vous faut.</p>
+    <p xml:lang="fi">Selain Gnome-työpöydälle, jonka selkeän käyttöliittymän avustuksella pystyt keskittyä tärkeimpään, eli sivujen sisältöön. Jos etsit helppokäyttöistä ja selkeää selainta, löysit sen juuri.</p>
+    <p xml:lang="fa">مرورگر وب برای میزکار گنوم، با امکاناتی نظیر یکپارچه‌سازی کامل با میزکار و یک رابط کاربری ساده و جذاب که می‌گذارد روی صفحات وبتان تمرکز کنید. اگر به دنبال نمایی ساده، مرتب و زیبا از وب هستید، این همان مرورگر شماست.</p>
+    <p xml:lang="eu">GNOMEren web nabigatzailea, mahaigainera egokitutako bateragarritasunarekin eta erabil errazeko erabiltzailearen interfazearekin web orrietan zentra zaitezen. Webaren ikuspegi eder, garbi eta sotil baten bila bazabiltza, hau da zure nabigatzailea.</p>
+    <p xml:lang="es">El navegador web de GNOME, que ofrece una estrecha integración con el escritorio y una interfaz de usuario simple e intuitiva que le permite centrarse en sus páginas web. Si está buscando una vista sencilla, limpia y bonita de la web, este es su navegador.</p>
+    <p xml:lang="eo">La reta foliumilo por GNOME, kun forta integriĝo kun la labortablo kaj simpla, intuicia grafika fasado, kiu permesas al vi fokusi viajn retpaĝojn. Se vi deziras simplan, puran, belan rigardon de la reto, ĉi tiu estas foliumilo via.</p>
+    <p xml:lang="en-GB">The web browser for GNOME, featuring tight integration with the desktop and a simple and intuitive user interface that allows you to focus on your web pages. If you’re looking for a simple, clean, beautiful view of the web, this is the browser for you.</p>
+    <p xml:lang="el">Ο περιηγητής Ιστού του GNOME, ενσωματώνεται στενά με την επιφάνεια εργασίας και διαθέτει μια απλή και διαισθητική διεπαφή χρήστη που σας επιτρέπει να εστιάζεσθε στις ιστοσελίδες σας. Αν ψάχνετε μια απλή, καθαρή και όμορφη προβολή στον Ιστό, τότε αυτός ο περιηγητής είναι για εσάς.</p>
+    <p xml:lang="de">Der Webbrowser für GNOME ist perfekt in die Arbeitsumgebung integriert und bietet eine einfache und intuitive Benutzeroberfläche, die es Ihnen ermöglicht, sich auf die Inhalte der Webseiten zu konzentrieren. Wenn Sie einen einfachen, klaren und wunderschönen Blick auf das Internet wollen, dann liegen Sie mit diesem Browser richtig.</p>
+    <p xml:lang="da">Webbrowseren til GNOME, som er tæt integreret med skrivebordet og har en simpel og intuitiv brugergrænseflade, der lader dig fokusere på dine websider. Hvis du er på udkig efter en enkel, ren og smuk visning af nettet, er dette den rigtige browser til dig.</p>
+    <p xml:lang="cs">Webový prohlížeč pro pracovní prostředí GNOME, který je s ním těsně integrován a má jednoduché a intuitivní uživatelské rozhraní, díky němuž se můžete soustředit jen na své webové stránky. Jestliže hledáte jednoduché, čisté a krásné zobrazení webů, je tohle prohlížeč pro vás.</p>
+    <p xml:lang="ca-valencia">El navegador del GNOME, amb una gran integració amb l'escriptori i una interfície d'usuari simple i intuïtiva que vos permet centrar-vos en les pàgines web. Si busqueu una vista simple, neta, bella de la xarxa, este és el vostre navegador.</p>
+    <p xml:lang="ca">El navegador web del GNOME, amb una estreta integració amb l'escriptori i una interfície d'usuari simple i intuïtiva que us permet centrar-vos en les pàgines web. Si busqueu una visualització senzilla, neta i bonica de la web, aquest és el vostre navegador.</p>
+    <p xml:lang="bg">Интернет браузърът на GNOME включва обширна интеграция с работната среда и изчистен интерфейс, който позволява да се съсредоточите върху уеб страниците. Ако искате просто да ползвате уеб — това е браузърът за вас.</p>
+    <p xml:lang="be-Cyrl">Вэб-браўзер для GNOME, які вылучаецца шчыльнай інтэграцыяй з асяроддзем, а таксама простым, інтуітыўна зразумелым інтэрфейсам, які дазваляе засяродзіцца на вэб-старонках. Калі вы шукаеце просты, лёгкі і прыгожы сродак аглядання сеціва, гэты браўзер для вас.</p>
+    <p xml:lang="ar">متصفح وب جنوم، و يتميز بتكامله مع سطح المكتب و واجهة استخدام بديهية تمكنك من التركيز على الصفحات التي تتصفحها.</p>
+    <p>
+      Web is often referred to by its code name, Epiphany.
+    </p>
+    <p xml:lang="zh-Hant-TW">《網頁》亦時常被稱為《Epiphany》。</p>
+    <p xml:lang="zh-Hans-CN">人们一般用 GNOME 浏览器的代号将其称为 Epiphany。</p>
+    <p xml:lang="uk">«Тенета» часто називають за їхньою кодовою назвою, Epiphany.</p>
+    <p xml:lang="tr">Web sıklıkla kod adıyla, yani Epiphany olarak anılır.</p>
+    <p xml:lang="th">“เว็บ” มักถูกเรียกด้วยชื่อเล่นอีกชื่อหนึ่งว่า Epiphany</p>
+    <p xml:lang="sv">Webb hänvisas ofta till med dess kodnamn, Epiphany.</p>
+    <p xml:lang="sr-Latn">Veb se često naziva Spoznaja (Epiphany) po svom kodnom imenu.</p>
+    <p xml:lang="sr-Cyrl">Веб се често назива Спознаја (Epiphany) по свом кодном имену.</p>
+    <p xml:lang="sl">Program Splet je pogosto poimenovan z delovnim imenom Epiphany.</p>
+    <p xml:lang="sk">Prehliadač Web je často označovaný svojím kódovým názvom Epiphany.</p>
+    <p xml:lang="ru">Веб-браузер часто упоминается под кодовым названием Epiphany.</p>
+    <p xml:lang="ro">Web este adesea menționat prin numele lui de cod, Epiphany.</p>
+    <p xml:lang="pt-BR">O Web é geralmente mencionado por seu codinome, Epiphany.</p>
+    <p xml:lang="pt">O Web é muitas vezes referido pelo seu nome de código, Epiphany.</p>
+    <p xml:lang="pl">Przeglądarka WWW znana jest też pod nazwą kodową Epiphany.</p>
+    <p xml:lang="pa">ਵੈੱਬ ਨੂੰ ਇਸ ਦੇ ਕੋਡ ਨਾਂ ਨਾਲ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ, ਏਪੀਫ਼ਨੀ</p>
+    <p xml:lang="nl">Web staat ook wel bekend onder zijn codenaam Epiphany.</p>
+    <p xml:lang="ne">वेबलाई अक्सर यसको कोड नाम, इपिफानीद्वारा उल्लेख गरिएको छ।.</p>
+    <p xml:lang="nb">Nettleser refereres ofte til med kodenavnet Epiphany.</p>
+    <p xml:lang="lv">Tīmekļa lietotni dažkārt dēvē arī par Epiphany, kas ir tā koda nosaukums.</p>
+    <p xml:lang="lt">GNOME žiniatinklis dažnai vadinamas jo kodiniu pavadinimu - Epiphany.</p>
+    <p xml:lang="ko">웹은 종종 에피퍼니라는 코드 네임으로 불립니다.</p>
+    <p xml:lang="ka">Web ხშირად მოიხსენიება თავისი კოდური სახელწოდებით, Epiphany.</p>
+    <p xml:lang="ja">Web はコード名から「Epiphany」と呼ばれることもよくあります。</p>
+    <p xml:lang="it">Spesso si fa riferimento a Web con il suo nome in codice, Epiphany.</p>
+    <p xml:lang="id">Web sering diacu memakai nama kodenya, Epiphany.</p>
+    <p xml:lang="hu">A Webre gyakran annak kódnevével, Epiphany néven hivatkoznak.</p>
+    <p xml:lang="hr">Web se često naziva po svojem kôdnom nazivu, Epiphany.</p>
+    <p xml:lang="hi">वेब को अक्सर इसके कोड नाम एपिफेनी से जाना जाता है।</p>
+    <p xml:lang="he">הדפדפן מכונה לעתים קרובות בשם הקוד שלו, Epiphany.</p>
+    <p xml:lang="gl">Web é normalmente chamado polo seu nome en código, Epiphany.</p>
+    <p xml:lang="fur">Tantis voltis si fâs riferiment a Web cul so non in codiç, Epiphany.</p>
+    <p xml:lang="fr">Web est souvent appelé par son nom de code, Epiphany.</p>
+    <p xml:lang="fi">Gnomen verkkoselaimesta käytetään usein myös sen alkuperäistä nimeä Epiphany.</p>
+    <p xml:lang="fa">وب اغلب با نام رمزی‌اش، اپیفنی مورد اشاره قرار می‌گیرد.</p>
+    <p xml:lang="eu">Weba aplikazioa bere kode-izenagatik ezaguna da: Epiphany.</p>
+    <p xml:lang="es">A menudo se nombra a Web con su nombre en clave, Epiphany.</p>
+    <p xml:lang="eo">Retejo ofte estas referita laŭ sia kodnomo, Epifanio.</p>
+    <p xml:lang="en-GB">Web is often referred to by its code name, Epiphany.</p>
+    <p xml:lang="el">Ο Ιστός GNOME αναφέρεται συχνά από το κωδικό του όνομα, Epiphany.</p>
+    <p xml:lang="de">Web wird häufig auch mit seinem Codenamen »Epiphany« bezeichnet.</p>
+    <p xml:lang="da">Web benævnes ofte med sit kodenavn Epiphany.</p>
+    <p xml:lang="cs">Pro aplikaci Web je často používán její kódový název Epiphany.</p>
+    <p xml:lang="ca">La web és sovint referida pel seu nom en clau, Epiphany.</p>
+    <p xml:lang="bg">Браузърът на GNOME е известен и с кодовото си име — Epiphany.</p>
+    <p xml:lang="be-Latn">«Sieciva» časta nazyvajuć adpaviedna z kodavaj nazvaj — Epiphany.</p>
+    <p xml:lang="be-Cyrl">«Сеціва» часта называюць адпаведна з кодавай назвай — Epiphany.</p>
+  </description>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://gitlab.gnome.org/GNOME/epiphany/raw/HEAD/data/screenshot.png</image>
+    </screenshot>
+  </screenshots>
+  <update_contact>mcatanzaro_at_gnome.org</update_contact>
+  <kudos>
+    <kudo>AppMenu</kudo>
+    <kudo>HiDpiIcon</kudo>
+    <kudo>ModernToolkit</kudo>
+    <kudo>SearchProvider</kudo>
+    <kudo>UserDocs</kudo>
+  </kudos>
+  <project_group>GNOME</project_group>
+  <project_license>GPL-3.0+</project_license>
+  <!-- developer_name tag deprecated with Appstream 1.0 -->
+  <developer_name>The GNOME Project</developer_name>
+  <developer_name xml:lang="zh-Hant-TW">GNOME 專案</developer_name>
+  <developer_name xml:lang="zh-Hans-CN">GNOME 项目</developer_name>
+  <developer_name xml:lang="uz-Cyrl">GNOME проекти</developer_name>
+  <developer_name xml:lang="uk">Проєкт GNOME</developer_name>
+  <developer_name xml:lang="tr">GNOME Projesi</developer_name>
+  <developer_name xml:lang="th">The GNOME Project</developer_name>
+  <developer_name xml:lang="ta">ஜீனோம் திட்டம்</developer_name>
+  <developer_name xml:lang="sv">GNOME-projektet</developer_name>
+  <developer_name xml:lang="sr-Latn">Projekat Gnom</developer_name>
+  <developer_name xml:lang="sr-Cyrl">Пројекат Гном</developer_name>
+  <developer_name xml:lang="sl">Projekt GNOME</developer_name>
+  <developer_name xml:lang="sk">Projekt GNOME</developer_name>
+  <developer_name xml:lang="ru">Проект GNOME</developer_name>
+  <developer_name xml:lang="ro">Proiectul GNOME</developer_name>
+  <developer_name xml:lang="pt-BR">O projeto GNOME</developer_name>
+  <developer_name xml:lang="pt">O Projeto GNOME</developer_name>
+  <developer_name xml:lang="pl">Projekt GNOME</developer_name>
+  <developer_name xml:lang="pa">ਗਨੋਮ ਪਰੋਜੈੱਕਟ</developer_name>
+  <developer_name xml:lang="oc">Lo projècte GNOME</developer_name>
+  <developer_name xml:lang="nl">Het GNOME-project</developer_name>
+  <developer_name xml:lang="ne">जिनोम परियोजना</developer_name>
+  <developer_name xml:lang="nb">GNOME prosjektet</developer_name>
+  <developer_name xml:lang="ms">Projek GNOME</developer_name>
+  <developer_name xml:lang="ml">ഗ്നോം പദ്ധതി</developer_name>
+  <developer_name xml:lang="lv">GNOME projekts</developer_name>
+  <developer_name xml:lang="lt">GNOME projektas</developer_name>
+  <developer_name xml:lang="ko">그놈 프로젝트</developer_name>
+  <developer_name xml:lang="kk-Cyrl">GNOME жобасы</developer_name>
+  <developer_name xml:lang="kab">Asenfaṛ n GNOME</developer_name>
+  <developer_name xml:lang="ka">პროექტი „GNOME“</developer_name>
+  <developer_name xml:lang="ja">The GNOME Project</developer_name>
+  <developer_name xml:lang="it">Il progetto GNOME</developer_name>
+  <developer_name xml:lang="ie">Li projecte GNOME</developer_name>
+  <developer_name xml:lang="id">Projek GNOME</developer_name>
+  <developer_name xml:lang="ia">Le projecto GNOME</developer_name>
+  <developer_name xml:lang="hu">A GNOME projekt</developer_name>
+  <developer_name xml:lang="hr">GNOME projekt</developer_name>
+  <developer_name xml:lang="hi">गनोम परियोजना</developer_name>
+  <developer_name xml:lang="he">מיזם GNOME</developer_name>
+  <developer_name xml:lang="gl">O proxecto GNOME</developer_name>
+  <developer_name xml:lang="fy">It GNOME Projekt</developer_name>
+  <developer_name xml:lang="fur">Il progjet GNOME</developer_name>
+  <developer_name xml:lang="fr">Le projet GNOME</developer_name>
+  <developer_name xml:lang="fi">Gnome-projekti</developer_name>
+  <developer_name xml:lang="fa">پروژهٔ گنوم</developer_name>
+  <developer_name xml:lang="eu">GNOME proiektua</developer_name>
+  <developer_name xml:lang="es">El proyecto GNOME</developer_name>
+  <developer_name xml:lang="eo">La projekto GNOME</developer_name>
+  <developer_name xml:lang="en-GB">The GNOME Project</developer_name>
+  <developer_name xml:lang="el">Το έργο GNOME</developer_name>
+  <developer_name xml:lang="de">Das GNOME-Projekt</developer_name>
+  <developer_name xml:lang="da">GNOME-projektet</developer_name>
+  <developer_name xml:lang="cs">Projekt GNOME</developer_name>
+  <developer_name xml:lang="ca-valencia">El projecte GNOME</developer_name>
+  <developer_name xml:lang="ca">El projecte GNOME</developer_name>
+  <developer_name xml:lang="bg">Проектът GNOME</developer_name>
+  <developer_name xml:lang="be-Latn">Prajekt GNOME</developer_name>
+  <developer_name xml:lang="be-Cyrl">Праект GNOME</developer_name>
+  <developer_name xml:lang="ar">مشروع جنوم</developer_name>
+  <developer_name xml:lang="af">Die GNOME Projek</developer_name>
+  <developer_name xml:lang="ab">The GNOME Project</developer_name>
+  <developer id="org.gnome">
+    <name>The GNOME Project</name>
+    <name xml:lang="zh-Hant-TW">GNOME 專案</name>
+    <name xml:lang="zh-Hans-CN">GNOME 项目</name>
+    <name xml:lang="uz-Cyrl">GNOME проекти</name>
+    <name xml:lang="uk">Проєкт GNOME</name>
+    <name xml:lang="tr">GNOME Projesi</name>
+    <name xml:lang="th">The GNOME Project</name>
+    <name xml:lang="ta">ஜீனோம் திட்டம்</name>
+    <name xml:lang="sv">GNOME-projektet</name>
+    <name xml:lang="sr-Latn">Projekat Gnom</name>
+    <name xml:lang="sr-Cyrl">Пројекат Гном</name>
+    <name xml:lang="sl">Projekt GNOME</name>
+    <name xml:lang="sk">Projekt GNOME</name>
+    <name xml:lang="ru">Проект GNOME</name>
+    <name xml:lang="ro">Proiectul GNOME</name>
+    <name xml:lang="pt-BR">O projeto GNOME</name>
+    <name xml:lang="pt">O Projeto GNOME</name>
+    <name xml:lang="pl">Projekt GNOME</name>
+    <name xml:lang="pa">ਗਨੋਮ ਪਰੋਜੈੱਕਟ</name>
+    <name xml:lang="oc">Lo projècte GNOME</name>
+    <name xml:lang="nl">Het GNOME-project</name>
+    <name xml:lang="ne">जिनोम परियोजना</name>
+    <name xml:lang="nb">GNOME prosjektet</name>
+    <name xml:lang="ms">Projek GNOME</name>
+    <name xml:lang="ml">ഗ്നോം പദ്ധതി</name>
+    <name xml:lang="lv">GNOME projekts</name>
+    <name xml:lang="lt">GNOME projektas</name>
+    <name xml:lang="ko">그놈 프로젝트</name>
+    <name xml:lang="kk-Cyrl">GNOME жобасы</name>
+    <name xml:lang="kab">Asenfaṛ n GNOME</name>
+    <name xml:lang="ka">პროექტი „GNOME“</name>
+    <name xml:lang="ja">The GNOME Project</name>
+    <name xml:lang="it">Il progetto GNOME</name>
+    <name xml:lang="ie">Li projecte GNOME</name>
+    <name xml:lang="id">Projek GNOME</name>
+    <name xml:lang="ia">Le projecto GNOME</name>
+    <name xml:lang="hu">A GNOME projekt</name>
+    <name xml:lang="hr">GNOME projekt</name>
+    <name xml:lang="hi">गनोम परियोजना</name>
+    <name xml:lang="he">מיזם GNOME</name>
+    <name xml:lang="gl">O proxecto GNOME</name>
+    <name xml:lang="fy">It GNOME Projekt</name>
+    <name xml:lang="fur">Il progjet GNOME</name>
+    <name xml:lang="fr">Le projet GNOME</name>
+    <name xml:lang="fi">Gnome-projekti</name>
+    <name xml:lang="fa">پروژهٔ گنوم</name>
+    <name xml:lang="eu">GNOME proiektua</name>
+    <name xml:lang="es">El proyecto GNOME</name>
+    <name xml:lang="eo">La projekto GNOME</name>
+    <name xml:lang="en-GB">The GNOME Project</name>
+    <name xml:lang="el">Το έργο GNOME</name>
+    <name xml:lang="de">Das GNOME-Projekt</name>
+    <name xml:lang="da">GNOME-projektet</name>
+    <name xml:lang="cs">Projekt GNOME</name>
+    <name xml:lang="ca-valencia">El projecte GNOME</name>
+    <name xml:lang="ca">El projecte GNOME</name>
+    <name xml:lang="bg">Проектът GNOME</name>
+    <name xml:lang="be-Latn">Prajekt GNOME</name>
+    <name xml:lang="be-Cyrl">Праект GNOME</name>
+    <name xml:lang="ar">مشروع جنوم</name>
+    <name xml:lang="af">Die GNOME Projek</name>
+    <name xml:lang="ab">The GNOME Project</name>
+  </developer>
+  <url type="homepage">https://apps.gnome.org/Epiphany</url>
+  <url type="bugtracker">https://gitlab.gnome.org/GNOME/epiphany/issues</url>
+  <url type="donation">https://www.gnome.org/donate/</url>
+  <url type="help">https://help.gnome.org/users/epiphany/stable/</url>
+  <url type="translate">https://l10n.gnome.org/module/epiphany</url>
+  <url type="vcs-browser">https://gitlab.gnome.org/GNOME/epiphany</url>
+  <url type="contribute">https://welcome.gnome.org/app/Epiphany</url>
+  <url type="contact">https://matrix.to/#/#epiphany:gnome.org</url>
+  <translation type="gettext">epiphany</translation>
+  <provides>
+    <binary>epiphany</binary>
+  </provides>
+  <launchable type="desktop-id">org.gnome.Epiphany.desktop</launchable>
+  <content_rating type="oars-1.1"/>
+  <recommends>
+    <control>keyboard</control>
+    <control>pointing</control>
+    <control>touch</control>
+  </recommends>
+  <requires>
+    <display_length compare="ge">360</display_length>
+  </requires>
+  <releases>
+    <release date="2025-06-26" version="48.5"/>
+    <release date="2025-06-26" version="48.4"/>
+    <release date="2025-04-24" version="48.3"/>
+    <release date="2025-04-22" version="48.2"/>
+    <release date="2025-04-21" version="48.1"/>
+    <release date="2025-03-13" version="48.0"/>
+    <release date="2025-02-26" version="48~rc"/>
+    <release date="2025-01-31" version="48~beta"/>
+    <release date="2025-01-09" version="48~alpha"/>
+    <release date="2024-10-22" version="47.2"/>
+    <release date="2024-10-14" version="47.1"/>
+    <release date="2024-09-12" version="47.0"/>
+    <release date="2024-08-30" version="47~rc"/>
+    <release date="2024-08-02" version="47~beta"/>
+    <release date="2024-06-29" version="47~alpha"/>
+    <release date="2024-06-29" version="46.2"/>
+    <release date="2024-05-29" version="46.1"/>
+    <release date="2024-03-15" version="46.0"/>
+    <release date="2024-02-29" version="46~rc"/>
+    <release date="2024-02-10" version="46~beta"/>
+    <release date="2024-01-05" version="46~alpha"/>
+    <release date="2024-01-05" version="45.2"/>
+    <release date="2023-11-06" version="45.1"/>
+    <release date="2023-09-15" version="45.0"/>
+    <release date="2023-07-28" version="45~beta"/>
+    <release date="2023-06-29" version="45~alpha"/>
+    <release date="2023-06-29" version="44.4"/>
+    <release date="2023-05-25" version="44.3"/>
+    <release date="2023-04-20" version="44.2"/>
+    <release date="2023-04-02" version="44.1"/>
+    <release date="2023-03-17" version="44.0"/>
+    <release date="2023-03-03" version="44~rc"/>
+    <release date="2023-02-11" version="44~beta"/>
+    <release date="2023-01-05" version="44~alpha"/>
+    <release date="2022-09-15" version="43.0"/>
+    <release date="2022-09-01" version="43~rc"/>
+    <release date="2022-08-05" version="43~beta"/>
+    <release date="2022-07-08" version="43~alpha"/>
+    <release date="2022-07-08" version="42.3"/>
+    <release date="2022-04-21" version="42.2"/>
+    <release date="2022-04-12" version="42.1"/>
+    <release date="2022-03-17" version="42.0"/>
+    <release date="2022-02-11" version="42~beta"/>
+    <release date="2022-01-06" version="42~alpha"/>
+    <release date="2021-12-20" version="41.3"/>
+    <release date="2021-12-16" version="41.2"/>
+    <release date="2021-12-16" version="41.1"/>
+    <release date="2021-09-16" version="41.0"/>
+    <release date="2021-09-02" version="41~rc"/>
+    <release date="2021-08-12" version="41~beta"/>
+    <release date="2021-07-02" version="41~alpha"/>
+    <release date="2021-06-04" version="40.2"/>
+    <release date="2021-04-29" version="40.1"/>
+    <release date="2021-03-19" version="40.0"/>
+    <release date="2021-03-12" version="40~rc"/>
+    <release date="2021-02-11" version="40~beta"/>
+    <release date="2021-01-07" version="40~alpha"/>
+    <release date="2020-12-01" version="3.38.2"/>
+    <release date="2020-10-06" version="3.38.1"/>
+    <release date="2020-09-11" version="3.38.0"/>
+    <release date="2020-09-04" version="3.37.92"/>
+    <release date="2020-08-20" version="3.37.91"/>
+    <release date="2020-08-06" version="3.37.90"/>
+    <release date="2020-07-02" version="3.37.3"/>
+    <release date="2020-05-29" version="3.37.2"/>
+    <release date="2020-04-25" version="3.37.1"/>
+    <release date="2020-03-27" version="3.36.1"/>
+    <release date="2020-03-07" version="3.36.0"/>
+    <release date="2020-02-27" version="3.35.92"/>
+    <release date="2020-02-14" version="3.35.91"/>
+    <release date="2020-02-01" version="3.35.90"/>
+    <release date="2019-01-03" version="3.35.3"/>
+    <release date="2019-11-22" version="3.35.2"/>
+    <release date="2019-10-11" version="3.35.1"/>
+    <release date="2019-10-04" version="3.34.1"/>
+    <release date="2019-09-07" version="3.34.0"/>
+    <release date="2019-09-01" version="3.33.92"/>
+    <release date="2019-08-16" version="3.33.91"/>
+    <release date="2019-08-05" version="3.33.90"/>
+    <release date="2019-07-14" version="3.33.4"/>
+  </releases>
+</component>

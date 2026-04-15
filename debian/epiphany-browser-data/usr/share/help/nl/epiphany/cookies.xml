@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<page xmlns="http://projectmallard.org/1.0/" xmlns:its="http://www.w3.org/2005/11/its" type="topic" style="task" id="cookies" xml:lang="nl">
+
+  <info>
+    <link type="guide" xref="index#privacy"/>
+    <link type="guide" xref="data"/>
+    <revision pkgversion="3.10" date="2013-07-02" status="candidate"/>
+
+    <credit type="author copyright">
+      <name>Ekaterina Gerasimova</name>
+      <email its:translate="no">kittykat3756@gmail.com</email>
+      <years>2013</years>
+    </credit>
+
+    <include xmlns="http://www.w3.org/2001/XInclude" href="legal.xml"/>
+  
+    <mal:credit xmlns:mal="http://projectmallard.org/1.0/" type="translator copyright">
+      <mal:name>Nathan Follens</mal:name>
+      <mal:email>nfollens@gnome.org</mal:email>
+      <mal:years>2022.</mal:years>
+    </mal:credit>
+  </info>
+
+  <title>Wat zijn cookies?</title>
+
+  <p>Een browser<em>cookie</em> is een kleine stukje gegevens verzonden door een website en opslagen op uw computer bij het surfen op die website. Wanneer u later terugkeert naar dezelfde website, kunnen de gegevens in het cookie opgehaald worden door de website, om deze te melden over uw vorige activiteit. Cookies zijn een gebruikelijke methode gebruikt door webservers om te weten of u ingelogd bent met een account op een specifieke website of niet.</p>
+
+</page>

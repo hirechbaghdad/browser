@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<page xmlns="http://projectmallard.org/1.0/" xmlns:its="http://www.w3.org/2005/11/its" type="topic" style="task" id="prob-restore-closed-page" xml:lang="eu">
+
+  <info>
+    <link type="guide" xref="index#prob"/>
+    <revision pkgversion="3.12" date="2014-02-24" status="review"/>
+    <revision pkgversion="3.33" date="2019-04-08" status="review"/>
+
+    <credit type="author copyright">
+      <name>Baptiste Mille-Mathias</name>
+      <email its:translate="no">baptistem@gnome.org</email>
+      <years>2014</years>
+    </credit>
+    <credit type="copyright editor">
+      <name>Ekaterina Gerasimova</name>
+      <email its:translate="no">kittykat3756@gmail.com</email>
+      <years>2014</years>
+    </credit>
+
+    <include xmlns="http://www.w3.org/2001/XInclude" href="legal.xml"/>
+
+    <desc>Nahi gabe itxi dudan web-orri bat berriro ireki nahi du.</desc>
+  </info>
+
+  <title>Nola leheneratu dezaket fitxa bat?</title>
+
+  <p>Itxitako orri guztiak leheneratu ditzakezu <app>Weba</app> aplikazioa irekita dagoen bitartean.</p>
+
+  <steps>
+    <item>
+      <p>Dakatu leihoaren goiko eskuineko izkinako menu-botoia eta hautatu <gui style="menuitem">Ireki berriro itxitako fitxa</gui>. Itxitako azken fitxa berriro irekiko da.</p>
+    </item>
+  </steps>
+
+  <p>Errepikatu urratsa behar den bezainbeste aldiz, nahi duzun fitxa leheneratu arte. Fitxak itxitako alderantzizko ordenan leheneratzen dira. Itxitako fitxa guztiak leheneratu ondoren, ezin dira fitxa gehiago leheneratu.</p>
+
+  <note style="important">
+    <p>Ez da posible <link xref="browse-private">nabigatze pribatuko</link> moduan itxitako fitxa bat leheneratu.</p>
+  </note>
+
+</page>

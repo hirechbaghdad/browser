@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<page xmlns="http://projectmallard.org/1.0/" xmlns:its="http://www.w3.org/2005/11/its" type="topic" style="task" id="pref-mouse-gestures" xml:lang="zh_CN">
+
+  <info>
+    <link type="guide" xref="index#pref"/>
+    <revision pkgversion="3.34" date="2019-06-14" status="review"/>
+    <revision pkgversion="3.38" date="2021-03-22" status="review"/>
+
+    <credit type="author copyright">
+      <name>Jan-Michael Brummer</name>
+      <email its:translate="no">jan.brummer@tabos.org</email>
+      <years>2019</years>
+    </credit>
+
+    <include xmlns="http://www.w3.org/2001/XInclude" href="legal.xml"/>
+
+    <desc>用鼠标浏览网页。</desc>
+  </info>
+
+  <title>使用鼠标手势</title>
+
+  <p>Mouse gestures offer a quick option to surf web pages without moving your hand to the keyboard.
+  These gestures are triggered by holding the middle mouse button while performing one of the
+  following mouse movements. If your mouse does not have a middle mouse button, you cannot use mouse
+  gestures.</p>
+
+  <steps>
+    <item>
+      <p>Press the menu button in the top-right corner of the window and select
+      <guiseq><gui style="menuitem">Preferences</gui>
+      <gui style="tab">General</gui></guiseq>.</p>
+    </item>
+    <item>
+      <p>Under <gui>Browsing</gui>, switch on <gui style="button">Mouse Gestures</gui>.</p>
+    </item>
+  </steps>
+
+  <p>目前支持的手势有以下几种：</p>
+
+  <list>
+    <item>
+      <p>按住鼠标中键，向左拖动，然后松开鼠标中键，会向后导航。</p>
+    </item>
+    <item>
+      <p>按住鼠标中键，向右拖动，然后松开鼠标中键，会向前导航。</p>
+    </item>
+    <item>
+      <p>按住鼠标中键，向下拖动，然后松开鼠标中键，会创建一个新标签。</p>
+    </item>
+    <item>
+      <p>按住鼠标中键，向下拖动，然后再向右拖动，然后松开鼠标中键，会关闭当前标签。</p>
+    </item>
+    <item>
+      <p>按住鼠标中键，先向上拖动，再向下拖动，然后松开鼠标中键，会重新加载当前标签。</p>
+    </item>
+  </list>
+
+</page>

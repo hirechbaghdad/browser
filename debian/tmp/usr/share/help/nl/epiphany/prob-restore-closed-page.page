@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<page xmlns="http://projectmallard.org/1.0/" xmlns:its="http://www.w3.org/2005/11/its" type="topic" style="task" id="prob-restore-closed-page" xml:lang="nl">
+
+  <info>
+    <link type="guide" xref="index#prob"/>
+    <revision pkgversion="3.12" date="2014-02-24" status="review"/>
+    <revision pkgversion="3.33" date="2019-04-08" status="review"/>
+
+    <credit type="author copyright">
+      <name>Baptiste Mille-Mathias</name>
+      <email its:translate="no">baptistem@gnome.org</email>
+      <years>2014</years>
+    </credit>
+    <credit type="copyright editor">
+      <name>Ekaterina Gerasimova</name>
+      <email its:translate="no">kittykat3756@gmail.com</email>
+      <years>2014</years>
+    </credit>
+
+    <include xmlns="http://www.w3.org/2001/XInclude" href="legal.xml"/>
+
+    <desc>Ik wil een tabblad dat ik per ongeluk gesloten heb opnieuw openen.</desc>
+  
+    <mal:credit xmlns:mal="http://projectmallard.org/1.0/" type="translator copyright">
+      <mal:name>Nathan Follens</mal:name>
+      <mal:email>nfollens@gnome.org</mal:email>
+      <mal:years>2022.</mal:years>
+    </mal:credit>
+  </info>
+
+  <title>Hoe kan ik een tabblad heropenen?</title>
+
+  <p>U kunt de pagina’s heropenen zolang nog minstens één instantie van <app>Web</app> draait.</p>
+
+  <steps>
+    <item>
+      <p>Klik op de menuknop in de rechterbovenhoek van het venster en selecteer <gui style="menuitem">Gesloten tabblad heropenen</gui>. Uw meest recent gesloten tabblad zal heropend worden.</p>
+    </item>
+  </steps>
+
+  <p>Herhaal deze stap zo vaak nodig tot u het gewenste tabblad heeft heropend. Tabbladen worden in omgekeerde volgorde heropend dan die waarin u ze gesloten heeft. Van zodra u alle gesloten tabbladen heeft heropend, zult u geen extra tabbladen meer kunnen heropenen.</p>
+
+  <note style="important">
+    <p>In de modus <link xref="browse-private">privénavigatie</link> is het niet mogelijk een gesloten tabblad te heropenen.</p>
+  </note>
+
+</page>

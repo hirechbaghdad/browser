@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<page xmlns="http://projectmallard.org/1.0/" xmlns:its="http://www.w3.org/2005/11/its" type="topic" style="task" id="cookies" xml:lang="eu">
+
+  <info>
+    <link type="guide" xref="index#privacy"/>
+    <link type="guide" xref="data"/>
+    <revision pkgversion="3.10" date="2013-07-02" status="candidate"/>
+
+    <credit type="author copyright">
+      <name>Ekaterina Gerasimova</name>
+      <email its:translate="no">kittykat3756@gmail.com</email>
+      <years>2013</years>
+    </credit>
+
+    <include xmlns="http://www.w3.org/2001/XInclude" href="legal.xml"/>
+  </info>
+
+  <title>Zer dira cookie-ak?</title>
+
+  <p>Nabigatzaileetako <em>cookie</em> elementuak datu-zati txikiak dira, webgune batek zure ordenagailura bidali dituenak gune horretan nabigatzen ari zinen bitartean. Geroago gune berera itzultzen bazara, cookie-an gordetako datuak hartuko ditu webguneak, lehenago ere bertara sartu zarela ohartarazteko guneari. Cookie-ak erabiltzen dira web-zerbitzariek jakin dezaten saioa hasita duzun ala ez webgune jakin batean.</p>
+
+</page>

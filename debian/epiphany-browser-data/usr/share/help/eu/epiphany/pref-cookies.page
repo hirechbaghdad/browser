@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<page xmlns="http://projectmallard.org/1.0/" xmlns:its="http://www.w3.org/2005/11/its" type="topic" style="task" id="pref-cookies" xml:lang="eu">
+
+  <info>
+    <link type="guide" xref="index#privacy"/>
+    <revision pkgversion="3.10" date="2013-07-02" status="candidate"/>
+    <revision pkgversion="3.12" date="2014-01-28" status="final"/>
+    <revision pkgversion="3.33" date="2019-04-08" status="final"/>
+    <revision pkgversion="40.alpha" date="2021-01-12" status="outdated"/>
+
+    <credit type="author copyright">
+      <name>Ekaterina Gerasimova</name>
+      <email its:translate="no">kittykat3756@gmail.com</email>
+      <years>2013</years>
+    </credit>
+    <credit type="copyright editor">
+      <name>Michael Hill</name>
+      <email its:translate="no">mdhill@gnome.org</email>
+      <years/>
+    </credit>
+    <credit type="copyright editor">
+      <name>Federico Bruni</name>
+      <email its:translate="no">fede@inventati.org</email>
+      <years>2021</years>
+    </credit>
+
+    <include xmlns="http://www.w3.org/2001/XInclude" href="legal.xml"/>
+
+    <desc>Nola aukeratu dezaket zein webgunek ezarri ditzaketen cookie-ak?</desc>
+  </info>
+
+  <title>Ezarri cookie-n hobespenak</title>
+
+  <!-- Include an explanation about cookies. -->
+  <include xmlns="http://www.w3.org/2001/XInclude" href="cookies.xml" xpointer="xmlns(mal=http://projectmallard.org/1.0/)xpointer(/mal:page/mal:p)"/>
+
+  <p>Cookie-ak onartu nahi dituzun, eta zein webgunetakoak onartzen dituzun, zehaztu daiteke.</p>
+
+  <steps>
+    <item>
+      <p>Sakatu leihoaren goiko eskuineko izkinako menu-botoia eta hautatu <guiseq><gui style="menuitem">Hobespenak</gui><gui style="tab">Pribatutasuna</gui></guiseq>.</p>
+    </item>
+    <item>
+      <p>Hautatu webgune guztietako cookie-ak, dagoeneko bisitatu dituzun webguneetako cookie-ak edo bat ere ez onartu nahi dituzun.</p>
+    </item>
+  </steps>
+
+  <p><gui>Zuk bisitatutako guneetakoak bakarrik</gui> erabili beharko zenuke normalean, aukera horrekin zure kontuetan saioa hasita eduki baitezakezu webgune gehienetan, eta aldi berean lehenago bisitatu ez dituzun webguneek ez dituzte cookie-ak utziko.</p>
+
+  <p><gui>Beti onartu</gui> aukeratzen bada cookie-ak onartzeko, lehenago bisitatu ez dituzun webguneek <em>hirugarrenen cookie-ak</em> utzi ahal izango dituzte. Hirugarrenen cookie-ak sarritan iragarleek eta sare sozialetako webguneek uzten dituzte, orokorrean interneten duzun jardueraren segimendua egiteko eta eduki pertsonalizatuak eskaintzeko. Kontuan izan zenbait webgunek, adibidez Outlook.com guneak, hirugarrenen cookie-ak erabiltzen dituztela saioa hasita duzun ala ez monitorizatzeko.</p>
+
+  <p><gui>Inoiz ere ez onartu</gui> aukeratzen bada cookie-ak onartzeko, arazoak izan ditzakezu zenbait webgunetan saioa hasteko, zure hobespenak gordetzeko edo erosketa-orgatxoan elementuak gehitzeko.</p>
+
+</page>

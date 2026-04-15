@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<page xmlns="http://projectmallard.org/1.0/" xmlns:its="http://www.w3.org/2005/11/its" type="topic" style="task" id="pref-mouse-gestures" xml:lang="de">
+
+  <info>
+    <link type="guide" xref="index#pref"/>
+    <revision pkgversion="3.34" date="2019-06-14" status="review"/>
+    <revision pkgversion="3.38" date="2021-03-22" status="review"/>
+
+    <credit type="author copyright">
+      <name>Jan-Michael Brummer</name>
+      <email its:translate="no">jan.brummer@tabos.org</email>
+      <years>2019</years>
+    </credit>
+
+    <include xmlns="http://www.w3.org/2001/XInclude" href="legal.xml"/>
+
+    <desc>Webseiten im Internet mit der Maus ansehen.</desc>
+  
+    <mal:credit xmlns:mal="http://projectmallard.org/1.0/" type="translator copyright">
+      <mal:name>Christian Kirbach</mal:name>
+      <mal:email>christian.kirbach@gmail.com</mal:email>
+      <mal:years>2013, 2014, 2015, 2019</mal:years>
+    </mal:credit>
+  
+    <mal:credit xmlns:mal="http://projectmallard.org/1.0/" type="translator copyright">
+      <mal:name>Benjamin Steinwender</mal:name>
+      <mal:email>b@stbe.at</mal:email>
+      <mal:years>2014, 2015</mal:years>
+    </mal:credit>
+  
+    <mal:credit xmlns:mal="http://projectmallard.org/1.0/" type="translator copyright">
+      <mal:name>Tim Sabsch</mal:name>
+      <mal:email>tim@sabsch.com</mal:email>
+      <mal:years>2019, 2021</mal:years>
+    </mal:credit>
+  
+    <mal:credit xmlns:mal="http://projectmallard.org/1.0/" type="translator copyright">
+      <mal:name>Jürgen Benvenuti</mal:name>
+      <mal:email>gastornis@posteo.org</mal:email>
+      <mal:years>2022, 2023</mal:years>
+    </mal:credit>
+  </info>
+
+  <title>Mausgesten verwenden</title>
+
+  <p>Mausgesten erlauben es Ihnen, Webseiten zu besuchen, ohne die Tastatur benutzen zu müssen. Diese Gesten werden aktiviert, indem die mittlere Maustaste gedrückt und dabei eine Bewegung durchgeführt wird. Wenn Ihre Maus keine mittlere Maustaste besitzt, können Sie keine Mausgesten nutzen.</p>
+
+  <steps>
+    <item>
+      <p>Öffnen Sie das Menü oben rechts im Fenster und wählen Sie dann <guiseq><gui style="menuitem">Einstellungen</gui> <gui style="tab">Allgemein</gui></guiseq>.</p>
+    </item>
+    <item>
+      <p>Unter <gui>Browsen</gui>, wechseln Sie zu <gui style="button">Mausgesten</gui>.</p>
+    </item>
+  </steps>
+
+  <p>Die folgenden Gesten werden momentan unterstützt:</p>
+
+  <list>
+    <item>
+      <p>Mittlere Maustaste gedrückt halten, nach links ziehen und dann die Maustaste loslassen: Zur vorherigen Seite wechseln.</p>
+    </item>
+    <item>
+      <p>Mittlere Maustaste gedrückt halten, nach rechts ziehen und dann die Maustaste loslassen: Zur nächsten Seite wechseln.</p>
+    </item>
+    <item>
+      <p>Mittlere Maustaste gedrückt halten, nach unten ziehen und dann die Maustaste loslassen: Neuen Tab anlegen.</p>
+    </item>
+    <item>
+      <p>Mittlere Maustaste gedrückt halten, nach unten und dann rechts ziehen und dann die Maustaste loslassen: Den aktuellen Tab schließen.</p>
+    </item>
+    <item>
+      <p>Mittlere Maustaste gedrückt halten, nach oben und dann unten ziehen und dann die Maustaste loslassen: Den aktuellen Tab neu laden.</p>
+    </item>
+  </list>
+
+</page>

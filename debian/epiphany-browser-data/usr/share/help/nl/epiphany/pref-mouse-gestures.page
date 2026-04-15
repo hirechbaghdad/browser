@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<page xmlns="http://projectmallard.org/1.0/" xmlns:its="http://www.w3.org/2005/11/its" type="topic" style="task" id="pref-mouse-gestures" xml:lang="nl">
+
+  <info>
+    <link type="guide" xref="index#pref"/>
+    <revision pkgversion="3.34" date="2019-06-14" status="review"/>
+    <revision pkgversion="3.38" date="2021-03-22" status="review"/>
+
+    <credit type="author copyright">
+      <name>Jan-Michael Brummer</name>
+      <email its:translate="no">jan.brummer@tabos.org</email>
+      <years>2019</years>
+    </credit>
+
+    <include xmlns="http://www.w3.org/2001/XInclude" href="legal.xml"/>
+
+    <desc>Surf op webpagina’s met de muis.</desc>
+  
+    <mal:credit xmlns:mal="http://projectmallard.org/1.0/" type="translator copyright">
+      <mal:name>Nathan Follens</mal:name>
+      <mal:email>nfollens@gnome.org</mal:email>
+      <mal:years>2022.</mal:years>
+    </mal:credit>
+  </info>
+
+  <title>Muisbewegingen gebruiken</title>
+
+  <p>Muisbewegingen bieden u de mogelijkheid om op een eenvoudige manier door webpagina’s te navigeren zonder uw hand naar het toetsenbord te verplaatsen. Deze bewegingen worden uitgevoerd door de middelste muisknop ingedrukt te houden terwijl u een van de volgende muisbewegingen uitvoert. Als uw muis niet over een middelste muisknop beschikt, kunt u geen gebruik maken van muisbewegingen.</p>
+
+  <steps>
+    <item>
+      <p>Klik op de menuknop in de rechterbovenhoek van het venster en selecteer <guiseq><gui style="menuitem">Voorkeuren</gui> <gui style="tab">Algemeen</gui></guiseq>.</p>
+    </item>
+    <item>
+      <p>Schakel onder <gui>Navigatie</gui> de optie <gui style="button">Muisbewegingen</gui> in.</p>
+    </item>
+  </steps>
+
+  <p>De volgende muisbewegingen worden momenteel ondersteund:</p>
+
+  <list>
+    <item>
+      <p>Om naar de vorige pagina te gaan houdt u de middelste muisknop ingedrukt, versleept u de muis naar links, en laat u vervolgens de middelste muisknop weer los.</p>
+    </item>
+    <item>
+      <p>Om naar de volgende pagina te gaan houdt u de middelste muisknop ingedrukt, versleept u de muis naar rechts, en laat u vervolgens de middelste muisknop weer los.</p>
+    </item>
+    <item>
+      <p>Om een nieuw tabblad aan te maken houdt u de middelste muisknop ingedrukt, versleept u de muis naar beneden, en laat u vervolgens de middelste muisknop weer los.</p>
+    </item>
+    <item>
+      <p>Om het huidige tabblad te sluiten houdt u de middelste muisknop ingedrukt, versleept u de muis naar beneden en dan naar rechts, en laat u vervolgens de middelste muisknop weer los.</p>
+    </item>
+    <item>
+      <p>Om het huidige tabblad te herladen houdt u de middelste muisknop ingedrukt, versleept u de muis naar boven en dan naar beneden, en laat u vervolgens de middelste muisknop weer los.</p>
+    </item>
+  </list>
+
+</page>

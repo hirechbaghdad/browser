@@ -1,0 +1,18 @@
+#!/usr/bin/make -f
+
+export DEB_BUILD_MAINT_OPTIONS = hardening=+all
+export DEB_LDFLAGS_MAINT_APPEND = -Wl,-O1 -Wl,-z,defs
+
+%:
+	dh $@
+
+override_dh_auto_configure:
+	dh_auto_configure -- \
+		-Dgranite=enabled
+
+execute_after_dh_install-arch:
+	cd debian/epiphany-browser/usr/bin \
+		&& mv epiphany-browser.sh epiphany-browser
+
+override_dh_auto_test:
+	dbus-run-session -- xvfb-run -a dh_auto_test
